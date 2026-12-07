@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+7d5471bf592440e8b96c4ee130858d00 CMakeFiles/localsendpurpose_autogen
+d1d70e57823c170e650d7b5a81b8fa43 localsendpurpose_autogen/timestamp

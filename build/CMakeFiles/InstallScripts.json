@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/serhii/src/localsend-purpose/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

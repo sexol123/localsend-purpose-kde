@@ -1,0 +1,303 @@
+/****************************************************************************
+** Meta object code from reading C++ file 'localsendpurpose.cpp'
+**
+** Created by: The Qt Meta Object Compiler version 69 (Qt 6.10.2)
+**
+** WARNING! All changes made in this file will be lost!
+*****************************************************************************/
+
+#include <QtCore/qmetatype.h>
+#include <QtCore/qplugin.h>
+
+#include <QtCore/qtmochelpers.h>
+
+#include <memory>
+
+
+#include <QtCore/qxptype_traits.h>
+#if !defined(Q_MOC_OUTPUT_REVISION)
+#error "The header file 'localsendpurpose.cpp' doesn't include <QObject>."
+#elif Q_MOC_OUTPUT_REVISION != 69
+#error "This file was generated using the moc from 6.10.2. It"
+#error "cannot be used with the include files from this version of Qt."
+#error "(The moc has changed too much.)"
+#endif
+
+#ifndef Q_CONSTINIT
+#define Q_CONSTINIT
+#endif
+
+QT_WARNING_PUSH
+QT_WARNING_DISABLE_DEPRECATED
+QT_WARNING_DISABLE_GCC("-Wuseless-cast")
+namespace {
+struct qt_meta_tag_ZN12LocalSendJobE_t {};
+} // unnamed namespace
+
+template <> constexpr inline auto LocalSendJob::qt_create_metaobjectdata<qt_meta_tag_ZN12LocalSendJobE_t>()
+{
+    namespace QMC = QtMocConstants;
+    QtMocHelpers::StringRefStorage qt_stringData {
+        "LocalSendJob"
+    };
+
+    QtMocHelpers::UintData qt_methods {
+    };
+    QtMocHelpers::UintData qt_properties {
+    };
+    QtMocHelpers::UintData qt_enums {
+    };
+    return QtMocHelpers::metaObjectData<LocalSendJob, qt_meta_tag_ZN12LocalSendJobE_t>(QMC::MetaObjectFlag{}, qt_stringData,
+            qt_methods, qt_properties, qt_enums);
+}
+Q_CONSTINIT const QMetaObject LocalSendJob::staticMetaObject = { {
+    QMetaObject::SuperData::link<Purpose::Job::staticMetaObject>(),
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN12LocalSendJobE_t>.stringdata,
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN12LocalSendJobE_t>.data,
+    qt_static_metacall,
+    nullptr,
+    qt_staticMetaObjectRelocatingContent<qt_meta_tag_ZN12LocalSendJobE_t>.metaTypes,
+    nullptr
+} };
+
+void LocalSendJob::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void **_a)
+{
+    auto *_t = static_cast<LocalSendJob *>(_o);
+    (void)_t;
+    (void)_c;
+    (void)_id;
+    (void)_a;
+}
+
+const QMetaObject *LocalSendJob::metaObject() const
+{
+    return QObject::d_ptr->metaObject ? QObject::d_ptr->dynamicMetaObject() : &staticMetaObject;
+}
+
+void *LocalSendJob::qt_metacast(const char *_clname)
+{
+    if (!_clname) return nullptr;
+    if (!strcmp(_clname, qt_staticMetaObjectStaticContent<qt_meta_tag_ZN12LocalSendJobE_t>.strings))
+        return static_cast<void*>(this);
+    return Purpose::Job::qt_metacast(_clname);
+}
+
+int LocalSendJob::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
+{
+    _id = Purpose::Job::qt_metacall(_c, _id, _a);
+    return _id;
+}
+namespace {
+struct qt_meta_tag_ZN15LocalSendPluginE_t {};
+} // unnamed namespace
+
+template <> constexpr inline auto LocalSendPlugin::qt_create_metaobjectdata<qt_meta_tag_ZN15LocalSendPluginE_t>()
+{
+    namespace QMC = QtMocConstants;
+    QtMocHelpers::StringRefStorage qt_stringData {
+        "LocalSendPlugin"
+    };
+
+    QtMocHelpers::UintData qt_methods {
+    };
+    QtMocHelpers::UintData qt_properties {
+    };
+    QtMocHelpers::UintData qt_enums {
+    };
+    return QtMocHelpers::metaObjectData<LocalSendPlugin, qt_meta_tag_ZN15LocalSendPluginE_t>(QMC::MetaObjectFlag{}, qt_stringData,
+            qt_methods, qt_properties, qt_enums);
+}
+Q_CONSTINIT const QMetaObject LocalSendPlugin::staticMetaObject = { {
+    QMetaObject::SuperData::link<Purpose::PluginBase::staticMetaObject>(),
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN15LocalSendPluginE_t>.stringdata,
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN15LocalSendPluginE_t>.data,
+    qt_static_metacall,
+    nullptr,
+    qt_staticMetaObjectRelocatingContent<qt_meta_tag_ZN15LocalSendPluginE_t>.metaTypes,
+    nullptr
+} };
+
+void LocalSendPlugin::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void **_a)
+{
+    auto *_t = static_cast<LocalSendPlugin *>(_o);
+    (void)_t;
+    (void)_c;
+    (void)_id;
+    (void)_a;
+}
+
+const QMetaObject *LocalSendPlugin::metaObject() const
+{
+    return QObject::d_ptr->metaObject ? QObject::d_ptr->dynamicMetaObject() : &staticMetaObject;
+}
+
+void *LocalSendPlugin::qt_metacast(const char *_clname)
+{
+    if (!_clname) return nullptr;
+    if (!strcmp(_clname, qt_staticMetaObjectStaticContent<qt_meta_tag_ZN15LocalSendPluginE_t>.strings))
+        return static_cast<void*>(this);
+    return Purpose::PluginBase::qt_metacast(_clname);
+}
+
+int LocalSendPlugin::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
+{
+    _id = Purpose::PluginBase::qt_metacall(_c, _id, _a);
+    return _id;
+}
+namespace {
+struct qt_meta_tag_ZN24localsendpurpose_factoryE_t {};
+} // unnamed namespace
+
+template <> constexpr inline auto localsendpurpose_factory::qt_create_metaobjectdata<qt_meta_tag_ZN24localsendpurpose_factoryE_t>()
+{
+    namespace QMC = QtMocConstants;
+    QtMocHelpers::StringRefStorage qt_stringData {
+        "localsendpurpose_factory"
+    };
+
+    QtMocHelpers::UintData qt_methods {
+    };
+    QtMocHelpers::UintData qt_properties {
+    };
+    QtMocHelpers::UintData qt_enums {
+    };
+    return QtMocHelpers::metaObjectData<localsendpurpose_factory, qt_meta_tag_ZN24localsendpurpose_factoryE_t>(QMC::MetaObjectFlag{}, qt_stringData,
+            qt_methods, qt_properties, qt_enums);
+}
+Q_CONSTINIT const QMetaObject localsendpurpose_factory::staticMetaObject = { {
+    QMetaObject::SuperData::link<KPluginFactory::staticMetaObject>(),
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN24localsendpurpose_factoryE_t>.stringdata,
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN24localsendpurpose_factoryE_t>.data,
+    qt_static_metacall,
+    nullptr,
+    qt_staticMetaObjectRelocatingContent<qt_meta_tag_ZN24localsendpurpose_factoryE_t>.metaTypes,
+    nullptr
+} };
+
+void localsendpurpose_factory::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void **_a)
+{
+    auto *_t = static_cast<localsendpurpose_factory *>(_o);
+    (void)_t;
+    (void)_c;
+    (void)_id;
+    (void)_a;
+}
+
+const QMetaObject *localsendpurpose_factory::metaObject() const
+{
+    return QObject::d_ptr->metaObject ? QObject::d_ptr->dynamicMetaObject() : &staticMetaObject;
+}
+
+void *localsendpurpose_factory::qt_metacast(const char *_clname)
+{
+    if (!_clname) return nullptr;
+    if (!strcmp(_clname, qt_staticMetaObjectStaticContent<qt_meta_tag_ZN24localsendpurpose_factoryE_t>.strings))
+        return static_cast<void*>(this);
+    if (!strcmp(_clname, "org.kde.KPluginFactory"))
+        return static_cast< KPluginFactory*>(this);
+    return KPluginFactory::qt_metacast(_clname);
+}
+
+int localsendpurpose_factory::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
+{
+    _id = KPluginFactory::qt_metacall(_c, _id, _a);
+    return _id;
+}
+
+#ifdef QT_MOC_EXPORT_PLUGIN_V2
+static constexpr unsigned char qt_pluginMetaDataV2_localsendpurpose_factory[] = {
+    0xbf, 
+    // "IID"
+    0x02,  0x76,  'o',  'r',  'g',  '.',  'k',  'd', 
+    'e',  '.',  'K',  'P',  'l',  'u',  'g',  'i', 
+    'n',  'F',  'a',  'c',  't',  'o',  'r',  'y', 
+    // "className"
+    0x03,  0x78,  0x18,  'l',  'o',  'c',  'a',  'l', 
+    's',  'e',  'n',  'd',  'p',  'u',  'r',  'p', 
+    'o',  's',  'e',  '_',  'f',  'a',  'c',  't', 
+    'o',  'r',  'y', 
+    // "MetaData"
+    0x04,  0xa3,  0x67,  'K',  'P',  'l',  'u',  'g', 
+    'i',  'n',  0xa5,  0x68,  'C',  'a',  't',  'e', 
+    'g',  'o',  'r',  'y',  0x69,  'U',  't',  'i', 
+    'l',  'i',  't',  'i',  'e',  's',  0x6b,  'D', 
+    'e',  's',  'c',  'r',  'i',  'p',  't',  'i', 
+    'o',  'n',  0x78,  0x2d,  'S',  'e',  'n',  'd', 
+    ' ',  'f',  'i',  'l',  'e',  's',  ' ',  'a', 
+    'n',  'd',  ' ',  'f',  'o',  'l',  'd',  'e', 
+    'r',  's',  ' ',  'o',  'v',  'e',  'r',  ' ', 
+    't',  'h',  'e',  ' ',  'l',  'o',  'c',  'a', 
+    'l',  ' ',  'n',  'e',  't',  'w',  'o',  'r', 
+    'k',  0x64,  'I',  'c',  'o',  'n',  0x6d,  'l', 
+    'o',  'c',  'a',  'l',  's',  'e',  'n',  'd', 
+    '_',  'a',  'p',  'p',  0x67,  'L',  'i',  'c', 
+    'e',  'n',  's',  'e',  0x70,  'G',  'P',  'L', 
+    '-',  '2',  '.',  '0',  '-',  'o',  'r',  '-', 
+    'l',  'a',  't',  'e',  'r',  0x64,  'N',  'a', 
+    'm',  'e',  0x73,  'S',  'e',  'n',  'd',  ' ', 
+    'w',  'i',  't',  'h',  ' ',  'L',  'o',  'c', 
+    'a',  'l',  'S',  'e',  'n',  'd',  0x77,  'X', 
+    '-',  'P',  'u',  'r',  'p',  'o',  's',  'e', 
+    '-',  'A',  'c',  't',  'i',  'o',  'n',  'D', 
+    'i',  's',  'p',  'l',  'a',  'y',  0x73,  'S', 
+    'e',  'n',  'd',  ' ',  'w',  'i',  't',  'h', 
+    ' ',  'L',  'o',  'c',  'a',  'l',  'S',  'e', 
+    'n',  'd',  0x75,  'X',  '-',  'P',  'u',  'r', 
+    'p',  'o',  's',  'e',  '-',  'P',  'l',  'u', 
+    'g',  'i',  'n',  'T',  'y',  'p',  'e',  's', 
+    0x81,  0x66,  'E',  'x',  'p',  'o',  'r',  't', 
+    0xff, 
+};
+QT_MOC_EXPORT_PLUGIN_V2(localsendpurpose_factory, localsendpurpose_factory, qt_pluginMetaDataV2_localsendpurpose_factory)
+#else
+QT_PLUGIN_METADATA_SECTION
+Q_CONSTINIT static constexpr unsigned char qt_pluginMetaData_localsendpurpose_factory[] = {
+    'Q', 'T', 'M', 'E', 'T', 'A', 'D', 'A', 'T', 'A', ' ', '!',
+    // metadata version, Qt version, architectural requirements
+    0, QT_VERSION_MAJOR, QT_VERSION_MINOR, qPluginArchRequirements(),
+    0xbf, 
+    // "IID"
+    0x02,  0x76,  'o',  'r',  'g',  '.',  'k',  'd', 
+    'e',  '.',  'K',  'P',  'l',  'u',  'g',  'i', 
+    'n',  'F',  'a',  'c',  't',  'o',  'r',  'y', 
+    // "className"
+    0x03,  0x78,  0x18,  'l',  'o',  'c',  'a',  'l', 
+    's',  'e',  'n',  'd',  'p',  'u',  'r',  'p', 
+    'o',  's',  'e',  '_',  'f',  'a',  'c',  't', 
+    'o',  'r',  'y', 
+    // "MetaData"
+    0x04,  0xa3,  0x67,  'K',  'P',  'l',  'u',  'g', 
+    'i',  'n',  0xa5,  0x68,  'C',  'a',  't',  'e', 
+    'g',  'o',  'r',  'y',  0x69,  'U',  't',  'i', 
+    'l',  'i',  't',  'i',  'e',  's',  0x6b,  'D', 
+    'e',  's',  'c',  'r',  'i',  'p',  't',  'i', 
+    'o',  'n',  0x78,  0x2d,  'S',  'e',  'n',  'd', 
+    ' ',  'f',  'i',  'l',  'e',  's',  ' ',  'a', 
+    'n',  'd',  ' ',  'f',  'o',  'l',  'd',  'e', 
+    'r',  's',  ' ',  'o',  'v',  'e',  'r',  ' ', 
+    't',  'h',  'e',  ' ',  'l',  'o',  'c',  'a', 
+    'l',  ' ',  'n',  'e',  't',  'w',  'o',  'r', 
+    'k',  0x64,  'I',  'c',  'o',  'n',  0x6d,  'l', 
+    'o',  'c',  'a',  'l',  's',  'e',  'n',  'd', 
+    '_',  'a',  'p',  'p',  0x67,  'L',  'i',  'c', 
+    'e',  'n',  's',  'e',  0x70,  'G',  'P',  'L', 
+    '-',  '2',  '.',  '0',  '-',  'o',  'r',  '-', 
+    'l',  'a',  't',  'e',  'r',  0x64,  'N',  'a', 
+    'm',  'e',  0x73,  'S',  'e',  'n',  'd',  ' ', 
+    'w',  'i',  't',  'h',  ' ',  'L',  'o',  'c', 
+    'a',  'l',  'S',  'e',  'n',  'd',  0x77,  'X', 
+    '-',  'P',  'u',  'r',  'p',  'o',  's',  'e', 
+    '-',  'A',  'c',  't',  'i',  'o',  'n',  'D', 
+    'i',  's',  'p',  'l',  'a',  'y',  0x73,  'S', 
+    'e',  'n',  'd',  ' ',  'w',  'i',  't',  'h', 
+    ' ',  'L',  'o',  'c',  'a',  'l',  'S',  'e', 
+    'n',  'd',  0x75,  'X',  '-',  'P',  'u',  'r', 
+    'p',  'o',  's',  'e',  '-',  'P',  'l',  'u', 
+    'g',  'i',  'n',  'T',  'y',  'p',  'e',  's', 
+    0x81,  0x66,  'E',  'x',  'p',  'o',  'r',  't', 
+    0xff, 
+};
+QT_MOC_EXPORT_PLUGIN(localsendpurpose_factory, localsendpurpose_factory)
+#endif  // QT_MOC_EXPORT_PLUGIN_V2
+
+QT_WARNING_POP

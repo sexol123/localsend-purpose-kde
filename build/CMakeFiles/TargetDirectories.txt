@@ -1,0 +1,9 @@
+/home/serhii/src/localsend-purpose/build/CMakeFiles/localsendpurpose.dir
+/home/serhii/src/localsend-purpose/build/CMakeFiles/edit_cache.dir
+/home/serhii/src/localsend-purpose/build/CMakeFiles/rebuild_cache.dir
+/home/serhii/src/localsend-purpose/build/CMakeFiles/list_install_components.dir
+/home/serhii/src/localsend-purpose/build/CMakeFiles/install.dir
+/home/serhii/src/localsend-purpose/build/CMakeFiles/install/local.dir
+/home/serhii/src/localsend-purpose/build/CMakeFiles/install/strip.dir
+/home/serhii/src/localsend-purpose/build/CMakeFiles/localsendpurpose_autogen_timestamp_deps.dir
+/home/serhii/src/localsend-purpose/build/CMakeFiles/localsendpurpose_autogen.dir
